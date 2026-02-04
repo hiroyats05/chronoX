@@ -1,0 +1,33 @@
+{
+  "descricao": "Cenário simples - sem histórico (tempo_real = tempo_planejado)",
+  "cenario": "Simulação conservadora sem histórico (apenas tempo_real)",
+  "custo_diario_trabalhador": 90,
+  "cenario_variacao": "conservador",
+  "atividades": [
+    {
+      "id": 1,
+      "nome": "Fundação",
+      "trabalho": 400,
+      "tempo_real": 80,
+      "recursos_cpm": [{"qir": 2, "kr": 90}],
+      "recursos_pert": [{"qir": 2, "kir": 90}]
+    },
+    {
+      "id": 2,
+      "nome": "Estrutura",
+      "trabalho": 600,
+      "tempo_real": 120,
+      "recursos_cpm": [{"qir": 2, "kr": 90}],
+      "recursos_pert": [{"qir": 2, "kir": 90}]
+    },
+    {
+      "id": 3,
+      "nome": "Acabamento",
+      "trabalho": 240,
+      "tempo_real": 40,
+      "recursos_cpm": [{"qir": 2, "kr": 90}],
+      "recursos_pert": [{"qir": 2, "kir": 90}]
+    }
+  ],
+  "prazo_desejado_dias": 50
+}

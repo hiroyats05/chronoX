@@ -1,0 +1,45 @@
+{
+  "descricao": "Cenário de obra com 4 atividades sequenciais",
+  "cenario": "Simulação equilibrada com histórico (tempo_real ≠ tempo_planejado)",
+  "custo_diario_trabalhador": 90,
+  "cenario_variacao": "equilibrado",
+  "atividades": [
+    {
+      "id": 1,
+      "nome": "A",
+      "trabalho": 490,
+      "tempo_real": 98,
+      "tempo_planejado": 90,
+      "recursos_cpm": [{"qir": 2, "kr": 90}],
+      "recursos_pert": [{"qir": 2, "kir": 90}]
+    },
+    {
+      "id": 2,
+      "nome": "B",
+      "trabalho": 2400,
+      "tempo_real": 160,
+      "tempo_planejado": 150,
+      "recursos_cpm": [{"qir": 2, "kr": 90}],
+      "recursos_pert": [{"qir": 2, "kir": 90}]
+    },
+    {
+      "id": 3,
+      "nome": "C",
+      "trabalho": 350,
+      "tempo_real": 17.5,
+      "tempo_planejado": 16,
+      "recursos_cpm": [{"qir": 2, "kr": 90}],
+      "recursos_pert": [{"qir": 2, "kir": 90}]
+    },
+    {
+      "id": 4,
+      "nome": "D",
+      "trabalho": 384,
+      "tempo_real": 384,
+      "tempo_planejado": 360,
+      "recursos_cpm": [{"qir": 3, "kr": 90}],
+      "recursos_pert": [{"qir": 3, "kir": 90}]
+    }
+  ],
+  "prazo_desejado_dias": 85
+}
