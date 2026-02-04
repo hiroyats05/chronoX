@@ -2,9 +2,9 @@
 
 ## 📋 Descrição
 
-**chronoX** é um software profissional de simulação de cronogramas, análise de riscos e planejamento de manutenção preditiva com KPIs, utilizado por empresas e profissionais do mercado de construção e projetos.
+**chronoX** é um software profissional de simulação de cronogramas, análise de riscos e planejamento de manutenção preditiva com KPIs futuramente, utilizado por empresas e profissionais do mercado de construção e projetos.
 
-Este repositório apresenta as **funções essenciais** do sistema:
+Este repositório apresenta **apenas** as **funções essenciais** do sistema:
 - 📊 **Desempenho Médio (DM)** - Análise de produtividade
 - 🎯 **PERT** (Program Evaluation and Review Technique) - Estimação estatística de durações
 - 📈 **CPM** (Critical Path Method) - Identificação do caminho crítico
